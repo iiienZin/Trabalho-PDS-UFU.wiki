@@ -1,15 +1,20 @@
-Welcome to the Trabalho-PDS-UFU!
-# `EasyPC Monitor - Sistema de Análise e Manutenção do Computador` 
-<img width="326" height="196" alt="image" src="https://github.com/user-attachments/assets/1f8aeedc-ad64-4be0-911c-57bd18468013" />
+# ` EasyStatusPC - Sistema de Análise e Manutenção do Computador` 
+<p align="center">
+<img src="https://github.com/user-attachments/assets/1c42cbf6-144a-40dd-834a-1a66c9c1d59c" width="80%">
+</p>
 
 ## Sobre o Sistema
 
-Este projeto consiste em um sistema simples de análise e manutenção básica do computador, desenvolvido para auxiliar usuários leigos a visualizar informações importantes sobre o funcionamento do sistema.
-A aplicação permite que o usuário visualize o uso de CPU e memória RAM, além de executar uma ação simples de manutenção no computador, liberando espaço através da limpeza da pasta TEMP.
-O sistema também registra um histórico simples das análises realizadas utilizando um banco de dados SQLite.
+O **EasyPC Monitor** é uma aplicação simples criada para ajudar usuários a entender melhor o funcionamento do seu computador e realizar pequenas ações de manutenção de forma prática.
+Com uma interface clara e intuitiva, o sistema permite acompanhar informações importantes do computador, como o **uso de CPU** e **memória RAM**, ajudando o usuário a identificar possíveis causas de lentidão ou desempenho baixo.
+Além disso, a aplicação oferece uma funcionalidade de **limpeza de arquivos temporários (pasta TEMP)**, permitindo liberar espaço no computador de maneira rápida e segura.
+Para complementar, o sistema também registra um **histórico das análises realizadas**, utilizando um banco de dados **SQLite**, possibilitando que o usuário acompanhe as verificações feitas anteriormente.
+ 
+## Por que criamos esse software?
 
-## Porque escolhemos desenvolver esse software? 
+O EasyPC Monitor foi criado com a ideia de tornar o cuidado com o computador **mais simples e acessível para qualquer pessoa**.
+Muitas vezes o computador começa a ficar lento e o usuário não sabe exatamente o que está acontecendo. Informações como uso de **CPU**, **memória RAM** ou até mesmo arquivos temporários acumulados acabam ficando escondidas ou difíceis de entender para quem não tem conhecimento técnico.
+Pensando nisso, desenvolvemos uma ferramenta que permite **analisar rapidamente o estado do computador** e realizar pequenas ações de manutenção de forma **RÁPIDA, SIMPLES e SEGURA**.
 
-Foi desenvolvido com o objetivo de criar uma ferramenta simples que permita ao usuário verificar rapidamente o estado do computador e realizar pequenas ações de manutenção.
-Muitos usuários não sabem como verificar o consumo de recursos do sistema ou como remover arquivos temporários que ocupam espaço no computador. Dessa forma, o sistema busca facilitar esse processo através de uma interface simples e intuitiva.
-Além disso, o projeto também teve como objetivo aplicar conceitos de Engenharia de Software, como organização de backlog, desenvolvimento em sprints e documentação do sistema utilizando o Jira e GitHub.
+## O Sistema
+Dessa forma, o EasyPC Monitor não é apenas uma ferramenta de análise do sistema, mas também um projeto desenvolvido seguindo práticas modernas de desenvolvimento de software 
